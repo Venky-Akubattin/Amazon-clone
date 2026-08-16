@@ -1,0 +1,253 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    box-sizing: border-box;
+}
+.navbar{
+    height: 60px;
+    background-color: #131A22;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+
+.border{
+    border: 2px solid transparent;
+}
+.border:hover{
+    border: 2px solid white;
+}
+.add-first{
+    color: #cccccc;
+    font-size: 0.80rem;
+    margin-left: 15px;
+}
+.add-second{
+    font-size: 1rem;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+.nav-search{
+    height: 40px;
+    width: 750px;
+    background-color: #febd68;
+    display: flex;
+    border-radius: 4px;
+}
+.nav-search:hover{
+    border:3px solid #febd68; 
+}
+.search-select{
+    
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    
+}
+.search-input{
+    width: 650px;
+    font-size: 1.1rem;
+    border: none;
+}
+.search-icon{
+    background-color: #febd68;
+    font-size: 1.5rem;
+    color: #0f1111;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+button{
+    background-color:#febd68;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border: none;
+}
+span{
+    font-size: 0.7rem;
+}
+.nav-2{
+    font-size: 0.80rem;
+    font-weight: 700;
+}
+.nav-cart i{
+    
+    font-size: 1.6rem;
+}
+.nav-cart{
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+.panel{
+    display: flex;
+    height: 40px;
+    background-color: #232F3E;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.panel-all{
+    display: flex;
+    align-items: center;
+    height: 40px;
+}
+.panel-ops{
+    height: 40px;
+    display: flex;
+    width: 65%;
+    justify-content: space-evenly;
+    padding-right: 100px;
+}
+a{
+    text-decoration:none;
+    color: white;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+.hero-sec{
+    height: 500px;
+    background-image: url('https://images-eu.ssl-images-amazon.com/images/G/31/INSLGW/PD26/Unrec_PDLU26_2._CB759821683_.jpg');
+    background-size: cover;
+}
+.offers{
+    display: flex;
+    justify-content: space-evenly;
+}
+.box{
+    height: 320px;
+    width: 25%;
+    margin-top: 300px;
+}
+.box-1{
+    display: flex;
+    flex-wrap: wrap;
+    height: 240px;
+    width: 280px;
+    justify-content: space-evenly;
+}
+.box-1 img {
+    width: calc(50% - 10px );
+    height: calc(50% - 10px );
+    object-fit: cover;
+}
+.box-2{
+    display: flex;
+    flex-wrap: wrap;
+    height: 240px;
+    width: 280px;
+    justify-content: space-evenly;
+}
+.box-2 img {
+    width: calc(50% - 10px );
+    height: calc(50% - 10px );
+    object-fit: cover;
+}
+.box-3{
+    display: flex;
+    flex-wrap: wrap;
+    height: 240px;
+    width: 280px;
+    justify-content: space-evenly;
+}
+.box-3 img {
+    width: calc(50% - 10px );
+    height: calc(50% - 10px );
+    object-fit: cover;
+}
+.box-4{
+    display: flex;
+    flex-wrap: wrap;
+    height: 240px;
+    width: 280px;
+    justify-content: space-evenly;
+}
+.box-4 img {
+    width: calc(50% - 10px );
+    height: calc(50% - 10px );
+    object-fit: cover;
+}
+h2{
+     color: #0f1111;
+}
+.collection{
+    display: flex;
+    justify-content: space-evenly;
+}
+.container{
+    height: 250px;
+    width: 23%;
+}
+
+.p1{
+    margin-top: 500px;
+    height: 50px;
+    background-color: #37475A;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.p2{
+
+    display: flex;
+    height: 500px;
+    font-size: 0.8rem;
+    background-color: #232F3E;
+    justify-content: space-evenly;
+    
+}
+ul a {
+    display: block;
+    padding-top: 30px;
+    color: #DDDDDD;
+}
+h3{
+    padding-top: 50px;
+    color: white;
+}
+.p3{
+    display: flex;
+    height: 70px;
+    background-color: #232F3E;
+    justify-content: center;
+    align-items: center;
+    border-top: 0.1px solid white;
+    gap: 10px;
+}
+.l{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 35px;
+    width: 150px;
+    background-color: #232F3E;
+    border: 1px solid white;
+    border-radius: 4px;
+    color: white;
+    gap: 10px;
+}
+#language{
+    background-color: #232F3E;
+    color: white;
+    border: none;
+}
+#country{
+    height: 30px;
+    width: 80px;
+    background-color: #232F3E;
+    border: 1px solid white;
+    color: white;
+    border-radius: 4px;
+}
+
+    
