@@ -123,7 +123,7 @@ a{
 .box{
     height: 320px;
     width: 25%;
-    margin-top: 300px;
+    margin-top: 500px;
 }
 .box-1{
     display: flex;
@@ -186,7 +186,7 @@ h2{
 }
 
 .p1{
-    margin-top: 500px;
+    margin-top: 700px;
     height: 50px;
     background-color: #37475A;
     color: white;
